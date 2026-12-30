@@ -1,0 +1,15 @@
+{
+  "name": "matrix-lab",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "test:ui": "node --experimental-vm-modules --test tests/ui.test.mjs",
+    "test:runtime": "node --experimental-vm-modules --test tests/runtime.test.mjs"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.12",
+    "pyodide": "314.0.8"
+  }
+}
